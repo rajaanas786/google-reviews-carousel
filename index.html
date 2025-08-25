@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google Places Reviews Carousel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2 class="heading">Google Places Reviews Carousel</h2>
+
+    <div class="input-container">
+      <input type="text" id="placeIdInput" placeholder="Enter Google Place ID" value="ChIJG-GhHutrXz4R32b_x95-YpY">
+      <input type="text" id="apiKeyInput" placeholder="Enter Google API Key" value="AIzaSyDN-NTwIJM-qHID-59LSO2OTCayrRSgjhg">
+      <button id="fetchReviewsBtn">Fetch Reviews</button>
+      <p class="info-text">Enter a Google Place ID and API Key to fetch reviews</p>
+    </div>
+
+    <div id="placeInfo" class="place-info" style="display: none;">
+      <div class="place-name" id="placeName"></div>
+      <div class="place-rating">
+        <span id="placeRating"></span>
+        <span id="placeUserRatingsTotal"></span>
+      </div>
+    </div>
+
+    <div class="carousel-container">
+      <div class="carousel" id="carousel">
+        <div class="loading">
+          <div class="spinner"></div>
+          <div>Enter a Place ID and API Key, then click "Fetch Reviews"</div>
+        </div>
+      </div>
+
+      <div class="navigation-container">
+        <button class="nav-btn prev" id="prevBtn" disabled>&#10094;</button>
+        
+        <div class="dots" id="dotsContainer"></div>
+        
+        <button class="nav-btn next" id="nextBtn" disabled>&#10095;</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
